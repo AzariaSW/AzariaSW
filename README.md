@@ -21,7 +21,7 @@
 
 [<img align="left" alt="AzariaAbenet | Email" width="22px" src="https://store-images.s-microsoft.com/image/apps.55245.13537716651231321.3067a421-6c2f-48a9-b77c-1e38e19146e6.10e2aa49-52ca-4e79-9a61-b6422978afb9?h=210" />][telegram]
 
-[telegram]: https://t.me/azaria-sw
+[telegram]: https://t.me/azaria_sw
 <!--
 **joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
