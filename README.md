@@ -2,11 +2,11 @@
 
 <h2>👨‍💻 Software Development Projects:</h2>
 
+  - [Full Stack portfolio](https://github.com/AzariaSW/azaria-sw)
+
   - [Quiz Game](https://github.com/AzariaSW/Quiz-Game)
 
   - [Exam taking site](https://github.com/bamlak4/ip-project)
-
-  - [Internship and Job portal in c++](https://github.com/AzariaSW/Internship-job-portal)
   
   
 <h2> 🤳 Connect with me:</h2>
