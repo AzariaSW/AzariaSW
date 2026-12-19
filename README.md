@@ -3,10 +3,11 @@
 <h2>👨‍💻 Software Development Projects:</h2>
 
   - [Full Stack portfolio](https://github.com/AzariaSW/azaria-sw)
+    
+  - [Nexus Compiler](https://github.com/AzariaSW/NEXUS)
 
   - [Quiz Game](https://github.com/AzariaSW/Quiz-Game)
 
-  - [Exam taking site](https://github.com/bamlak4/ip-project)
   
   
 <h2> 🤳 Connect with me:</h2>
