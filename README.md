@@ -1,39 +1,95 @@
-<h1>Hi, I'm Azaria! <br/>Software Engineering Student @AASTU
+# Hi, I'm Azaria
 
-<h2>👨‍💻 Software Development Projects:</h2>
+Software Engineering student at Addis Ababa Science and Technology University (AASTU).
 
-  - [Full Stack portfolio](https://github.com/AzariaSW/azaria-sw)
-    
-  - [Nexus Compiler](https://github.com/AzariaSW/NEXUS)
+I build software, explore engineering challenges, and turn ideas into working products. My primary interests are backend engineering, full-stack development, and designing reliable software systems.
 
-  - [Quiz Game](https://github.com/AzariaSW/Quiz-Game)
+[Portfolio](https://azaria-sw.vercel.app/) | [GitHub](https://github.com/AzariaSW) | [LinkedIn](https://www.linkedin.com/in/azaria-abenet-795875377)
 
-  
-  
-<h2> 🤳 Connect with me:</h2>
+---
 
-[<img align="left" alt="AzariaAbenet | LinkedIn" width="22px" src="https://cdn-icons-png.flaticon.com/512/2496/2496097.png" />][linkedin]
+## Selected Projects
 
-[linkedin]: https://www.linkedin.com/in/azaria-abenet-795875377
+### 01. [Azaria-SW - Full Stack Portfolio](https://github.com/AzariaSW/azaria-sw)
 
-[<img align="left" alt="AzariaAbenet | Email" width="22px" src="https://icones.pro/wp-content/uploads/2021/03/icone-gmail-logo.png" />][email]
+A full-stack portfolio platform with a Linux-inspired interface, dynamic content management, and a dedicated admin dashboard.
 
-[email]: mailto:azaria.abenet25@gmail.com
+- REST API development and JWT authentication
+- PostgreSQL database with Prisma ORM
+- Cloud file storage and automated file management
+- Docker-based development and deployment
+- CI/CD pipelines with GitHub Actions
 
-[<img align="left" alt="AzariaAbenet | Email" width="22px" src="https://store-images.s-microsoft.com/image/apps.55245.13537716651231321.3067a421-6c2f-48a9-b77c-1e38e19146e6.10e2aa49-52ca-4e79-9a61-b6422978afb9?h=210" />][telegram]
+**Stack:** React, Node.js, Express, PostgreSQL, Prisma, Docker
 
-[telegram]: https://t.me/azaria_sw
-<!--
-**joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[Live Website](https://azaria-sw.vercel.app/) | [Source Code](https://github.com/AzariaSW/azaria-sw)
 
-Here are some ideas to get you started:
+### 02. [NEXUS - Programming Language & Compiler](https://github.com/AzariaSW/NEXUS)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A statically typed programming language and compiler built from scratch in Rust, featuring a complete compilation pipeline and a custom stack-based virtual machine.
+
+- Lexical, syntax, and semantic analysis
+- Abstract Syntax Tree and symbol management
+- Intermediate representation and code optimization
+- Bytecode generation and validation
+- Custom virtual machine and execution engine
+
+**Stack:** Rust
+
+[Source Code](https://github.com/AzariaSW/NEXUS)
+
+### 03. [COSMOS - Interactive Universe Laboratory](https://github.com/AzariaSW/Cosmos)
+
+An interactive 3D universe featuring procedural environments, a black hole simulation, and GPU-accelerated particle systems.
+
+- Procedural star fields and animated nebulae
+- Custom GLSL shaders for black hole accretion disks
+- Screen-space gravitational lensing
+- GPU particle simulation with CPU fallback
+- Interactive camera and simulation controls
+
+**Stack:** JavaScript, React, Three.js, WebGL, GLSL
+
+[Live Demo](https://azariasw.github.io/Cosmos/) | [Source Code](https://github.com/AzariaSW/Cosmos)
+
+### 04. [Quiz Game](https://github.com/AzariaSW/Quiz-Game)
+
+A quiz-based application developed as a software development project.
+
+[Source Code](https://github.com/AzariaSW/Quiz-Game)
+
+---
+
+## Technical Skills
+
+**Languages**
+- Java, JavaScript, PHP, Rust, SQL, Dart
+
+**Backend Development**
+- Node.js, Express.js, REST APIs
+- PostgreSQL, MySQL, Prisma
+
+**Frontend Development**
+- React, HTML, CSS, Vite
+
+**Mobile Development**
+- Flutter
+
+**Tools & Infrastructure**
+- Git, GitHub, Docker, GitHub Actions(CI/CD)
+
+**Graphics Programming**
+- Three.js, WebGL, GLSL
+
+---
+
+## Connect
+
+- **Portfolio:** https://azaria-sw.vercel.app/
+- **LinkedIn:** https://www.linkedin.com/in/azaria-abenet-795875377
+- **Email:** azaria.abenet25@gmail.com
+- **Telegram:** https://t.me/azaria_sw
+
+---
+
+<sub>Building, learning, and improving one project at a time.</sub>
